@@ -1,0 +1,120 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-extutils-hascompiler:perl-extutils-hascompiler:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Cwd)",
+      "perl(DynaLoader)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(ExtUtils::Mksymlists)",
+      "perl(File::Basename)",
+      "perl(File::Path)",
+      "perl(File::Spec)",
+      "perl(File::Spec::Functions)",
+      "perl(File::Temp)",
+      "perl(IO::Handle)",
+      "perl(IPC::Open3)",
+      "perl(Test::More)",
+      "perl(base)",
+      "perl(blib)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(DynaLoader)",
+      "perl(ExtUtils::Mksymlists)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-ExtUtils-HasCompiler@0.025-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "bc94b8859a685cb0cc7b1e71163710c42b0bfb9ad43d51b847bf46518ff10f61",
+  "metadata_format": 2,
+  "package_dir": "perl-ExtUtils-HasCompiler",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-ExtUtils-HasCompiler.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "ExtUtils-HasCompiler-0.025.tar.gz",
+        "gost12": "4ffcf43088a31cbd4d33cfbb5f7b8dae92b8119dfadb9bdd36bb3f51aef60989",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "ExtUtils-HasCompiler-0.025.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/ExtUtils-HasCompiler-0.025.tar.gz",
+        "sha256": "02e1e7275df00682d3ca8ea1c27a30591d6dd08b3e3865c0958afae911635a66",
+        "size": 16203,
+        "token": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/ExtUtils-HasCompiler-0.025.tar.gz",
+        "wanted": "ExtUtils-HasCompiler-0.025.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.025-1",
+    "gost12": "3330578e00b7bcb4924b6f5a8a5500c2a6ae64313cfa87fc7359258ed61bde0e",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-ExtUtils-HasCompiler",
+    "preprocessed_sha256": "0fce59a618d2425bdde4bc8f76fe55eeeeddbcab5fae498698ccf677dc36b99e",
+    "release": "1",
+    "sha256": "89b4801fa4f5535e504ccdc8dededba4de902160108d1e89d279497eb1f09964",
+    "summary": "Check for the presence of a compiler (XS capability)",
+    "url": "https://metacpan.org/release/ExtUtils-HasCompiler",
+    "version": "0.025"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

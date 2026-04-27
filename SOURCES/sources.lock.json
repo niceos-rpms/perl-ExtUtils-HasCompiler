@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "ExtUtils-HasCompiler-0.025.tar.gz",
+      "gost12": "4ffcf43088a31cbd4d33cfbb5f7b8dae92b8119dfadb9bdd36bb3f51aef60989",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "ExtUtils-HasCompiler-0.025.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/ExtUtils-HasCompiler-0.025.tar.gz",
+      "sha256": "02e1e7275df00682d3ca8ea1c27a30591d6dd08b3e3865c0958afae911635a66",
+      "size": 16203,
+      "token": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/ExtUtils-HasCompiler-0.025.tar.gz",
+      "wanted": "ExtUtils-HasCompiler-0.025.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-ExtUtils-HasCompiler",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.025-1",
+    "name": "perl-ExtUtils-HasCompiler",
+    "release": "1",
+    "version": "0.025"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-ExtUtils-HasCompiler.spec",
+    "gost12": "3330578e00b7bcb4924b6f5a8a5500c2a6ae64313cfa87fc7359258ed61bde0e",
+    "preprocessed_sha256": "0fce59a618d2425bdde4bc8f76fe55eeeeddbcab5fae498698ccf677dc36b99e",
+    "sha256": "89b4801fa4f5535e504ccdc8dededba4de902160108d1e89d279497eb1f09964"
+  }
+}
